@@ -4,7 +4,6 @@ A class that represents agents data, object: id, value, src, dest,speed and pos.
 
 **pokemons:** <br />
 --------------------
-<br />
 A class that represents agents data, object: id, value, src, dest,speed and pos. <br />
 **pokemons:** <br />
 
