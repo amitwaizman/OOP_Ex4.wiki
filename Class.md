@@ -1,6 +1,7 @@
 class:
 ---------
 **Agents:**<br />
+-----------------
 A class that represents agents data, object: id, value, src, dest,speed and pos.<br />
 **pokemons:** <br />
 A class that represents pokemons data, object: value, type, pos and tag.<br />
@@ -36,6 +37,7 @@ Chermander represents a Pokemon with type 1 i.e. src> dest. <br />
 * onClicked:Ends the game when the stop button is pressed. <br />
 * runAlgo:Running process of the Pokemon inlay algorithm. <br />
 * display:Introducing the game. <br />
+
 **main:**<br />
 Run the game <br />
 **Node:**<br />
