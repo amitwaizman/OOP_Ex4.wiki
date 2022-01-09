@@ -45,12 +45,19 @@ Chermander represents a Pokemon with type 1 i.e. src> dest. <br />
 * display:Introducing the game. <br />
 
 **main:**<br />
+----------------------
 Run the game <br />
+
 **Node:**<br />
+------------------
 A class that represents node data, object: id, pos, weight, tag and dict to edge in and dict to edge out. <br />
+
 **Edge:** <br />
+----------------
 A class that represents edges data object: weight id1=src, id2=dest. <br />
+
 **DiGraph:** <br />
+---------------------
 A class that implements the interface GraphInterface, object: sizeNode, sizeEdge, listNode, listEdge, mc. <br />
 -function: <br />
 * v_size:returns the number of nodes in this graph <br />
@@ -65,6 +72,7 @@ A class that implements the interface GraphInterface, object: sizeNode, sizeEdge
 * remove_edge:removes an edge from the graph. <br />
 
 **GraphAlgo:** <br />
+----------------------
 A class that implements the interface GraphAlgoInterface, object: DiGraph Graph. <br />
 -function: <br />
 * get_graph:return the graph that the algorithm works on. <br />
@@ -82,11 +90,17 @@ A class that implements the interface GraphAlgoInterface, object: DiGraph Graph.
 *isFound: checks if the nodes in list a are in list b. <br />
 *Dijkstra: <br />
 We implemented the Dijkstra algorithm the algorithm gets a nodes src and updates שccording to the algorithm the weight of each nodes the minimum distance from src to the node,the algorithm returns a dictionary representing for each nodes the node that preceding in the path from the src to the node.<br />
+
 ***Test:***  <br />
+---------------------
 A class to check the AlgoPokmen by unittest <br />
+
 **TestDiGraph:** <br />
+------------------------
 A class that test DiGraph function. <br />
+
 **TestGraphAlgo:** <br />
+---------------------------
 A class that test GraphAlgo function. <br />
 
 
