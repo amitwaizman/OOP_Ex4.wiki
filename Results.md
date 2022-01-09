@@ -1,2 +1,2 @@
-level | grade | moves
----------------------
+| level | grade | moves |
+| ----- | ----- | ----- |
