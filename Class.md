@@ -1,8 +1,10 @@
 **Agents:**<br />
 ----------------- 
+**pokemons:** <br />
+--------------------
 <br />
 A class that represents agents data, object: id, value, src, dest,speed and pos. <br />
-`_**pokemons:** <br />_`
+**pokemons:** <br />
 
 
 A class that represents pokemons data, object: value, type, pos and tag.<br />
