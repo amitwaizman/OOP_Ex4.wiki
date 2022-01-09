@@ -10,6 +10,8 @@ A class that implements the interface GraphInterface, object: sizeNode, sizeEdge
 A class that implements the interface GraphAlgoInterface, object: DiGraph Graph.<br/>
 **MyGui:** <br/>
 Department for presenting the game <br/>
+Picatsu represents a Pokemon with type-1 meaning src> dest. <br />
+Chermander represents a Pokemon with type 1 i.e. src> dest. <br />
 **AlgoPokemon:** <br/>
 Department for the implementation of Pokemon placement to the agent <br/>
 **client:**<br/>
