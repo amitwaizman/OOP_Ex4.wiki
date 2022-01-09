@@ -2,8 +2,8 @@
 ----------------- 
 <br />
 A class that represents agents data, object: id, value, src, dest,speed and pos. <br />
-## **pokemons:** <br />
-
+**pokemons:** <br />
+------------------------------------------------------------------
 
 A class that represents pokemons data, object: value, type, pos and tag.<br />
 **AlgoPoknem:**<br />
