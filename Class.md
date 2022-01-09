@@ -22,9 +22,13 @@ A class for the implementation of Pokemon placement to the agent, object: listp-
 *json_pokemons: Loading Pokemon from the server <br />
 *json_Agents: Loading agent from the server <br />
 *jsoninfo: Loading info from the server <br />
+
 **client:** <br />
+-----------------------------------
 communicating with the "server" <br />
+
 ***MyGui***  <br />
+--------------------------------
 Displays the game, object: algo=AlgoPokempn, client.. <br />
 Picatsu represents a Pokemon with type-1 meaning src> dest. <br />
 Chermander represents a Pokemon with type 1 i.e. src> dest. <br />
