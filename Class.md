@@ -1,9 +1,8 @@
-class:
----------
 **Agents:**<br />
 -----------------
 A class that represents agents data, object: id, value, src, dest,speed and pos.<br />
 **pokemons:** <br />
+-------------------
 A class that represents pokemons data, object: value, type, pos and tag.<br />
 **AlgoPoknem:**<br />
 A class for the implementation of Pokemon placement to the agent, object: listp- list of pokemons, listA- list of agents, info, g-GraphAlgo and client. <br />
