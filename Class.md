@@ -1,6 +1,4 @@
 **The class:**
-***
-<br/>
 **Node:** <br/>
 A class that represents node data, object: id, pos, weight, tag and dict to edge in and dict to edge out.  <br/>
 **Edge:**<br/>
